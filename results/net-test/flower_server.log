@@ -1,0 +1,49 @@
+2026-12-09 19:47:21,005 WARNING 
+Setting `min_available_clients` lower than `min_fit_clients` or
+`min_evaluate_clients` can cause the server to fail when there are too few clients
+connected to the server. `min_available_clients` must be set to a value larger
+than or equal to the values of `min_fit_clients` and `min_evaluate_clients`.
+
+2026-12-09 19:47:25,388 WARNING DEPRECATED FEATURE: flwr.server.start_server() is deprecated.
+	Instead, use the `flower-superlink` CLI command to start a SuperLink as shown below:
+
+		$ flower-superlink --insecure
+
+	To view usage and all available options, run:
+
+		$ flower-superlink --help
+
+	Using `start_server()` is deprecated.
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+2026-12-09 19:47:25,393 INFO Starting Flower server, config: num_rounds=2, round_timeout=120.0s
+2026-12-09 19:47:25,414 INFO Flower ECE: gRPC server running (2 rounds), SSL is disabled
+2026-12-09 19:47:25,414 INFO [INIT]
+2026-12-09 19:47:25,414 INFO Using initial global parameters provided by strategy
+2026-12-09 19:47:25,416 INFO Starting evaluation of initial global parameters
+2026-12-09 19:47:25,420 INFO initial parameters (loss, other metrics): 2.3025851249694824, {'accuracy': 0.094}
+2026-12-09 19:47:25,420 INFO 
+2026-12-09 19:47:25,423 INFO [ROUND 1]
+2026-12-09 19:47:57,383 INFO configure_fit: strategy sampled 1 clients (out of 1)
+2026-12-09 19:47:57,440 INFO aggregate_fit: received 1 results and 0 failures
+2026-12-09 19:47:57,446 WARNING No fit_metrics_aggregation_fn provided
+2026-12-09 19:47:57,451 INFO fit progress: (1, 0.00962358433753252, {'accuracy': 1.0}, 32.02962459999253)
+2026-12-09 19:47:57,453 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 19:47:57,454 INFO 
+2026-12-09 19:47:57,455 INFO [ROUND 2]
+2026-12-09 19:47:57,470 INFO configure_fit: strategy sampled 1 clients (out of 1)
+2026-12-09 19:47:57,509 INFO aggregate_fit: received 1 results and 0 failures
+2026-12-09 19:47:57,555 INFO fit progress: (2, 0.005922120995819569, {'accuracy': 1.0}, 32.13365770000382)
+2026-12-09 19:47:57,556 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 19:47:57,559 INFO 
+2026-12-09 19:47:57,562 INFO [SUMMARY]
+2026-12-09 19:47:57,562 INFO Run finished 2 round(s) in 32.14s
+2026-12-09 19:47:57,563 INFO 	History (loss, centralized):
+2026-12-09 19:47:57,563 INFO 		round 0: 2.3025851249694824
+2026-12-09 19:47:57,564 INFO 		round 1: 0.00962358433753252
+2026-12-09 19:47:57,564 INFO 		round 2: 0.005922120995819569
+2026-12-09 19:47:57,565 INFO 	History (metrics, centralized):
+2026-12-09 19:47:57,565 INFO 	{'accuracy': [(0, 0.094), (1, 1.0), (2, 1.0)]}
+2026-12-09 19:47:57,567 INFO 

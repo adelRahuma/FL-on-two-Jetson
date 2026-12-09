@@ -1,0 +1,21 @@
+2026-12-09 01:51:35 [server] key service (hybrid/aes128gcm) on 127.0.0.1:9100
+2026-12-09 01:51:47 [server] task=torch rounds=5 min_clients=2 seed=0 evaluating on cpu host=DESKTOP-UT6IR4H flwr=1.45.0
+2026-12-09 01:51:53 [server] round 0 (untrained model): loss=2.2936 acc=0.1485
+2026-12-09 01:52:33 [server] round 1: sent the global model to 2 client(s) (828780 B, mode hybrid)
+2026-12-09 01:52:56 [server] round 1: received 2 valid update(s) from pc-a(30000), pc-b(30000); aggregating
+2026-12-09 01:53:02 [server] round 1: loss=0.0859 acc=0.9725 | round time 23.06 s (+ 5.47 s evaluation) | clients: pc-a(30000);pc-b(30000)
+2026-12-09 01:53:02 [server] round 2: sent the global model to 2 client(s) (828780 B, mode hybrid)
+2026-12-09 01:53:27 [server] round 2: received 2 valid update(s) from pc-a(30000), pc-b(30000); aggregating
+2026-12-09 01:53:31 [server] round 2: loss=0.0546 acc=0.9814 | round time 24.87 s (+ 4.41 s evaluation) | clients: pc-a(30000);pc-b(30000)
+2026-12-09 01:53:31 [server] round 3: sent the global model to 2 client(s) (828780 B, mode hybrid)
+2026-12-09 01:53:55 [server] round 3: received 2 valid update(s) from pc-a(30000), pc-b(30000); aggregating
+2026-12-09 01:53:59 [server] round 3: loss=0.0485 acc=0.9843 | round time 23.68 s (+ 4.04 s evaluation) | clients: pc-a(30000);pc-b(30000)
+2026-12-09 01:53:59 [server] round 4: sent the global model to 2 client(s) (828780 B, mode hybrid)
+2026-12-09 01:54:22 [server] round 4: received 2 valid update(s) from pc-a(30000), pc-b(30000); aggregating
+2026-12-09 01:54:26 [server] round 4: loss=0.0427 acc=0.9868 | round time 23.54 s (+ 3.92 s evaluation) | clients: pc-a(30000);pc-b(30000)
+2026-12-09 01:54:26 [server] round 5: sent the global model to 2 client(s) (828780 B, mode hybrid)
+2026-12-09 01:54:50 [server] round 5: received 2 valid update(s) from pc-b(30000), pc-a(30000); aggregating
+2026-12-09 01:54:54 [server] round 5: loss=0.0366 acc=0.9886 | round time 23.27 s (+ 4.19 s evaluation) | clients: pc-b(30000);pc-a(30000)
+2026-12-09 01:54:54 [server] FINAL: accuracy 0.9886, loss 0.0366, total training time 136.28 s over 5 rounds (mean 23.68 s/round)
+2026-12-09 01:54:54 [server] final model saved to results/mnist-pc/final_model.npz (sha256 335ed9b12866a81b...)
+2026-12-09 01:54:54 [server] logs in results/mnist-pc/

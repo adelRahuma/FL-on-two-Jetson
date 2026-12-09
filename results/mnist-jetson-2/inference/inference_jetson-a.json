@@ -1,0 +1,50 @@
+{
+  "tag": "jetson-a",
+  "device": "cuda",
+  "cuda_available": true,
+  "gpu_name": "Orin",
+  "torch_version": "2.15.0+cu132",
+  "cuda_version": "13.2",
+  "hostname": "jetson1",
+  "machine": "aarch64",
+  "model_file": "/home/adel/pqfl-jetson/results/mnist-jetson-2/final_model.npz",
+  "model_sha256": "aecef16bc6a126da3ccf6710b589c70f1e8cc067e1a6909c131dd3a7ff9ba5c8",
+  "sample_indices": [
+    165,
+    409,
+    752,
+    1752,
+    2696,
+    3076,
+    5107,
+    6364,
+    8132,
+    8498
+  ],
+  "seed": 0,
+  "count": 10,
+  "sample_accuracy": 1.0,
+  "per_image_ms": {
+    "mean": 1.9244130999140907,
+    "median": 1.21373650017631,
+    "min": 1.1691589998008567,
+    "max": 4.654716000004555
+  },
+  "batch_of_samples_ms_median": 1.1122934997729317,
+  "batch_size": 10,
+  "warmup_runs": 5,
+  "batch_repeats": 20,
+  "predictions": [
+    5,
+    1,
+    4,
+    5,
+    9,
+    4,
+    7,
+    7,
+    5,
+    2
+  ],
+  "time": "2026-12-09 11:10:16"
+}

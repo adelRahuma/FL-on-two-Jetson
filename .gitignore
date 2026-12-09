@@ -1,0 +1,6 @@
+pqfl-venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+psk.bin
+data/

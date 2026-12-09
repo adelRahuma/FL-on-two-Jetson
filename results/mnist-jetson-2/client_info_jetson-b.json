@@ -1,0 +1,20 @@
+{
+  "client_id": "jetson-b",
+  "task": "torch",
+  "mode": "hybrid",
+  "partition": 1,
+  "num_partitions": 2,
+  "seed": 0,
+  "epochs": 1,
+  "server": "192.168.0.4",
+  "run_id": "mnist-jetson-2",
+  "started": "2026-12-09 20:07:31",
+  "device": "cuda",
+  "cuda_available": true,
+  "gpu_name": "Orin",
+  "torch_version": "2.15.0+cu132",
+  "cuda_version": "13.2",
+  "hostname": "jetson2",
+  "machine": "aarch64",
+  "num_train_examples": 30000
+}

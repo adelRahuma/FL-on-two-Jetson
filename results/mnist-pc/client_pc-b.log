@@ -1,0 +1,10 @@
+2026-12-09 01:52:32 [client pc-b] task=torch device=cpu torch=2.15.0+cpu cuda=- partition=1/2 train_examples=30000 seed=0 host=DESKTOP-UT6IR4H
+2026-12-09 01:52:32 [client pc-b] WARNING: PyTorch does not see a GPU; training will run on the CPU
+2026-12-09 01:52:32 [client pc-b] connecting to 127.0.0.1:8080 (key service port 9100)
+2026-12-09 01:52:33 [client pc-b] round 1: hybrid handshake 38.3 ms (919 B sent, 896 B received)
+2026-12-09 01:52:56 [client pc-b] round 1: trained on 30000 examples in 22.91 s, loss 0.2722, train acc 0.9187, device cpu; sent 828820 B (hybrid)
+2026-12-09 01:53:27 [client pc-b] round 2: trained on 30000 examples in 24.67 s, loss 0.0448, train acc 0.9865, device cpu; sent 828820 B (hybrid)
+2026-12-09 01:53:55 [client pc-b] round 3: trained on 30000 examples in 23.65 s, loss 0.0326, train acc 0.9899, device cpu; sent 828820 B (hybrid)
+2026-12-09 01:54:22 [client pc-b] round 4: trained on 30000 examples in 23.50 s, loss 0.0259, train acc 0.9920, device cpu; sent 828820 B (hybrid)
+2026-12-09 01:54:50 [client pc-b] round 5: trained on 30000 examples in 23.24 s, loss 0.0208, train acc 0.9934, device cpu; sent 828820 B (hybrid)
+2026-12-09 01:54:54 [client pc-b] finished

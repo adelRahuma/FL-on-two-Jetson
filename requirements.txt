@@ -1,0 +1,8 @@
+# Tested together: Python 3.13, flwr 1.45.0, liboqs-python 0.16.0 (bundled liboqs build), cryptography 50.0.1, numpy.
+flwr>=1.45,<2
+liboqs-python>=0.14
+cryptography>=42
+numpy>=1.26
+pytest>=8
+pyserial>=3.5          # LoRa modem link (pqfl/loralink.py)
+# For --task torch on the Jetson: install the PyTorch + torchvision wheels built for your JetPack release.

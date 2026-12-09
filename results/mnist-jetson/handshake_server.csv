@@ -1,0 +1,3 @@
+ts,side,client_id,mode,session_id,handshake_ms
+1796845881.357630,server,jetson-b,hybrid,18eb41c4ded0b9371e1851b65305869f,55.95569999422878
+1796845881.480094,server,jetson-a,hybrid,b4f75dde3604d28bb3a425bf514a758f,22.935000000870787

@@ -1,0 +1,9 @@
+2026-12-09 10:51:18 [client jetson-b] task=torch device=cuda (Orin) torch=2.15.0+cu132 cuda=13.2 partition=1/2 train_examples=30000 seed=0 host=jetson1
+2026-12-09 10:51:18 [client jetson-b] connecting to 192.168.0.4:8080 (key service port 9100)
+2026-12-09 10:51:20 [client jetson-b] round 1: hybrid handshake 62.3 ms (923 B sent, 896 B received)
+2026-12-09 10:51:35 [client jetson-b] round 1: trained on 30000 examples in 14.67 s, loss 0.2719, train acc 0.9189, device cuda, GPU peak 19 MB; sent 828820 B (hybrid)
+2026-12-09 10:51:53 [client jetson-b] round 2: trained on 30000 examples in 10.33 s, loss 0.0453, train acc 0.9866, device cuda, GPU peak 19 MB; sent 828820 B (hybrid)
+2026-12-09 10:52:10 [client jetson-b] round 3: trained on 30000 examples in 10.38 s, loss 0.0327, train acc 0.9900, device cuda, GPU peak 19 MB; sent 828820 B (hybrid)
+2026-12-09 10:52:26 [client jetson-b] round 4: trained on 30000 examples in 10.37 s, loss 0.0260, train acc 0.9923, device cuda, GPU peak 19 MB; sent 828820 B (hybrid)
+2026-12-09 10:52:42 [client jetson-b] round 5: trained on 30000 examples in 10.33 s, loss 0.0208, train acc 0.9936, device cuda, GPU peak 19 MB; sent 828820 B (hybrid)
+2026-12-09 10:52:48 [client jetson-b] finished

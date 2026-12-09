@@ -1,0 +1,2 @@
+ts,client_id,mode,round,session_id,handshake_ms,bytes_sent,bytes_recv
+1796845880.309983,jetson-a,hybrid,1,b4f75dde3604d28bb3a425bf514a758f,29.631,923,896

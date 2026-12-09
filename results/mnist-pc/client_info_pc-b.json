@@ -1,0 +1,20 @@
+{
+  "client_id": "pc-b",
+  "task": "torch",
+  "mode": "hybrid",
+  "partition": 1,
+  "num_partitions": 2,
+  "seed": 0,
+  "epochs": 1,
+  "server": "127.0.0.1",
+  "run_id": "mnist-pc",
+  "started": "2026-12-09 01:52:32",
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_name": "",
+  "torch_version": "2.15.0+cpu",
+  "cuda_version": "",
+  "hostname": "DESKTOP-UT6IR4H",
+  "machine": "AMD64",
+  "num_train_examples": 30000
+}

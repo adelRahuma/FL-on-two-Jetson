@@ -1,0 +1,5 @@
+ts,round,direction,client_id,mode,event,detail,session_ms,crypto_ms,plain_bytes,wire_bytes
+1796845677.382107,1,down,jetson-b,hybrid,ok,,153.249,0.303,31676,31716
+1796845677.441897,1,up,jetson-b,hybrid,ok,,,1.447,31676,31716
+1796845677.470606,2,down,jetson-b,hybrid,ok,,11.132,0.131,31676,31716
+1796845677.513526,2,up,jetson-b,hybrid,ok,,,0.538,31676,31716

@@ -1,0 +1,53 @@
+2026-12-09 20:07:33,020 WARNING DEPRECATED FEATURE: flwr.client.start_client() is deprecated.
+	Instead, use the `flower-supernode` CLI command to start a SuperNode as shown below:
+
+		$ flower-supernode --insecure --superlink='<IP>:<PORT>'
+
+	To view all available options, run:
+
+		$ flower-supernode --help
+
+	Using `start_client()` is deprecated.
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+2026-12-09 20:07:33,022 DEBUG Using InMemoryObjectStore
+2026-12-09 20:07:33,031 DEBUG Opened insecure gRPC connection (no certificates were passed)
+2026-12-09 20:07:33,033 DEBUG ChannelConnectivity.IDLE
+2026-12-09 20:07:33,034 DEBUG ChannelConnectivity.CONNECTING
+2026-12-09 20:07:33,100 DEBUG ChannelConnectivity.READY
+2026-12-09 20:07:33,381 INFO 
+2026-12-09 20:07:33,381 INFO Received: get_properties message 26787bcc-bb9b-4bf5-9e2c-523f0f382d57
+2026-12-09 20:07:33,399 INFO Sent reply
+2026-12-09 20:07:33,452 INFO 
+2026-12-09 20:07:33,453 INFO Received: train message e106af4c-f551-4a1e-b431-e762e1e38f37
+2026-12-09 20:07:44,751 INFO Sent reply
+2026-12-09 20:07:47,987 INFO 
+2026-12-09 20:07:47,988 INFO Received: get_properties message 7941a564-1483-49cf-b5c3-65cb8f5dfff9
+2026-12-09 20:07:47,988 INFO Sent reply
+2026-12-09 20:07:48,141 INFO 
+2026-12-09 20:07:48,141 INFO Received: train message 8fdd85f7-2153-41e9-943d-b28756b9952c
+2026-12-09 20:07:58,417 INFO Sent reply
+2026-12-09 20:08:01,996 INFO 
+2026-12-09 20:08:01,996 INFO Received: get_properties message a950a6d5-55be-4af9-b398-f3372ae8953b
+2026-12-09 20:08:01,997 INFO Sent reply
+2026-12-09 20:08:02,062 INFO 
+2026-12-09 20:08:02,062 INFO Received: train message e92fd9bd-bc95-4dbc-86ef-f3bd1d1494a6
+2026-12-09 20:08:12,305 INFO Sent reply
+2026-12-09 20:08:15,898 INFO 
+2026-12-09 20:08:15,898 INFO Received: get_properties message ab7dcca1-31b0-4177-8cbf-09df3c18515b
+2026-12-09 20:08:15,899 INFO Sent reply
+2026-12-09 20:08:15,960 INFO 
+2026-12-09 20:08:15,961 INFO Received: train message 0cd66392-70fd-4873-9cc0-93fc4d731e21
+2026-12-09 20:08:26,208 INFO Sent reply
+2026-12-09 20:08:30,007 INFO 
+2026-12-09 20:08:30,008 INFO Received: get_properties message f947df20-10b1-4473-a93b-14366cd4960d
+2026-12-09 20:08:30,009 INFO Sent reply
+2026-12-09 20:08:30,064 INFO 
+2026-12-09 20:08:30,064 INFO Received: train message ef470d70-cd43-4b86-9ab8-e15cabdfa3f9
+2026-12-09 20:08:40,365 INFO Sent reply
+2026-12-09 20:08:43,877 INFO 
+2026-12-09 20:08:43,877 INFO Received: reconnect message 3831fb35-ebb0-4fe1-8b5b-315576f19837
+2026-12-09 20:08:43,881 DEBUG gRPC channel closed
+2026-12-09 20:08:43,882 INFO Disconnect and shut down

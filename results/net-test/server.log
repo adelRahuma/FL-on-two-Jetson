@@ -1,0 +1,12 @@
+2026-12-09 19:47:20 [server] key service (hybrid/aes128gcm) on 0.0.0.0:9100
+2026-12-09 19:47:21 [server] task=numpy rounds=2 min_clients=1 seed=0 evaluating on cpu host=DESKTOP-UT6IR4H flwr=1.45.0
+2026-12-09 19:47:25 [server] round 0 (untrained model): loss=2.3026 acc=0.0940
+2026-12-09 19:47:57 [server] round 1: sent the global model to 1 client(s) (31676 B, mode hybrid)
+2026-12-09 19:47:57 [server] round 1: received 1 valid update(s) from jetson-b(2000); aggregating
+2026-12-09 19:47:57 [server] round 1: loss=0.0096 acc=1.0000 | round time 0.22 s (+ 0.00 s evaluation) | clients: jetson-b(2000)
+2026-12-09 19:47:57 [server] round 2: sent the global model to 1 client(s) (31676 B, mode hybrid)
+2026-12-09 19:47:57 [server] round 2: received 1 valid update(s) from jetson-b(2000); aggregating
+2026-12-09 19:47:57 [server] round 2: loss=0.0059 acc=1.0000 | round time 0.06 s (+ 0.00 s evaluation) | clients: jetson-b(2000)
+2026-12-09 19:47:57 [server] FINAL: accuracy 1.0000, loss 0.0059, total training time 0.29 s over 2 rounds (mean 0.14 s/round)
+2026-12-09 19:47:57 [server] final model saved to results/net-test/final_model.npz (sha256 7a4093d1d3c3c996...)
+2026-12-09 19:47:57 [server] logs in results/net-test/

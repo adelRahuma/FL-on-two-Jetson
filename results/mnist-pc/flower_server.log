@@ -1,0 +1,69 @@
+2026-12-09 01:51:49,503 WARNING DEPRECATED FEATURE: flwr.server.start_server() is deprecated.
+	Instead, use the `flower-superlink` CLI command to start a SuperLink as shown below:
+
+		$ flower-superlink --insecure
+
+	To view usage and all available options, run:
+
+		$ flower-superlink --help
+
+	Using `start_server()` is deprecated.
+
+            This is a deprecated feature. It will be removed
+            entirely in future versions of Flower.
+        
+2026-12-09 01:51:49,503 INFO Starting Flower server, config: num_rounds=5, round_timeout=120.0s
+2026-12-09 01:51:49,524 INFO Flower ECE: gRPC server running (5 rounds), SSL is disabled
+2026-12-09 01:51:49,526 INFO [INIT]
+2026-12-09 01:51:49,526 INFO Using initial global parameters provided by strategy
+2026-12-09 01:51:49,527 INFO Starting evaluation of initial global parameters
+2026-12-09 01:51:53,254 INFO initial parameters (loss, other metrics): 2.293578047180176, {'accuracy': 0.1485}
+2026-12-09 01:51:53,254 INFO 
+2026-12-09 01:51:53,254 INFO [ROUND 1]
+2026-12-09 01:52:33,863 INFO configure_fit: strategy sampled 2 clients (out of 2)
+2026-12-09 01:52:56,843 INFO aggregate_fit: received 2 results and 0 failures
+2026-12-09 01:52:56,855 WARNING No fit_metrics_aggregation_fn provided
+2026-12-09 01:53:02,319 INFO fit progress: (1, 0.08588421180658043, {'accuracy': 0.9725}, 69.06704669999817)
+2026-12-09 01:53:02,319 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 01:53:02,319 INFO 
+2026-12-09 01:53:02,319 INFO [ROUND 2]
+2026-12-09 01:53:02,334 INFO configure_fit: strategy sampled 2 clients (out of 2)
+2026-12-09 01:53:27,192 INFO aggregate_fit: received 2 results and 0 failures
+2026-12-09 01:53:31,598 INFO fit progress: (2, 0.054566360405366866, {'accuracy': 0.9814}, 98.35509289999754)
+2026-12-09 01:53:31,598 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 01:53:31,598 INFO 
+2026-12-09 01:53:31,598 INFO [ROUND 3]
+2026-12-09 01:53:31,617 INFO configure_fit: strategy sampled 2 clients (out of 2)
+2026-12-09 01:53:55,285 INFO aggregate_fit: received 2 results and 0 failures
+2026-12-09 01:53:59,315 INFO fit progress: (3, 0.04845058606872335, {'accuracy': 0.9843}, 126.07435549999718)
+2026-12-09 01:53:59,331 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 01:53:59,331 INFO 
+2026-12-09 01:53:59,331 INFO [ROUND 4]
+2026-12-09 01:53:59,331 INFO configure_fit: strategy sampled 2 clients (out of 2)
+2026-12-09 01:54:22,859 INFO aggregate_fit: received 2 results and 0 failures
+2026-12-09 01:54:26,785 INFO fit progress: (4, 0.04267092416211963, {'accuracy': 0.9868}, 153.54044689999864)
+2026-12-09 01:54:26,785 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 01:54:26,785 INFO 
+2026-12-09 01:54:26,785 INFO [ROUND 5]
+2026-12-09 01:54:26,804 INFO configure_fit: strategy sampled 2 clients (out of 2)
+2026-12-09 01:54:50,055 INFO aggregate_fit: received 2 results and 0 failures
+2026-12-09 01:54:54,279 INFO fit progress: (5, 0.03663561516271439, {'accuracy': 0.9886}, 181.03518699999768)
+2026-12-09 01:54:54,279 INFO configure_evaluate: no clients selected, skipping evaluation
+2026-12-09 01:54:54,279 INFO 
+2026-12-09 01:54:54,279 INFO [SUMMARY]
+2026-12-09 01:54:54,279 INFO Run finished 5 round(s) in 181.04s
+2026-12-09 01:54:54,279 INFO 	History (loss, centralized):
+2026-12-09 01:54:54,279 INFO 		round 0: 2.293578047180176
+2026-12-09 01:54:54,279 INFO 		round 1: 0.08588421180658043
+2026-12-09 01:54:54,279 INFO 		round 2: 0.054566360405366866
+2026-12-09 01:54:54,279 INFO 		round 3: 0.04845058606872335
+2026-12-09 01:54:54,279 INFO 		round 4: 0.04267092416211963
+2026-12-09 01:54:54,279 INFO 		round 5: 0.03663561516271439
+2026-12-09 01:54:54,279 INFO 	History (metrics, centralized):
+2026-12-09 01:54:54,295 INFO 	{'accuracy': [(0, 0.1485),
+2026-12-09 01:54:54,295 INFO 	              (1, 0.9725),
+2026-12-09 01:54:54,295 INFO 	              (2, 0.9814),
+2026-12-09 01:54:54,295 INFO 	              (3, 0.9843),
+2026-12-09 01:54:54,295 INFO 	              (4, 0.9868),
+2026-12-09 01:54:54,295 INFO 	              (5, 0.9886)]}
+2026-12-09 01:54:54,295 INFO 

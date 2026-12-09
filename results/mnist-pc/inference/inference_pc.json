@@ -1,0 +1,50 @@
+{
+  "tag": "pc",
+  "device": "cpu",
+  "cuda_available": false,
+  "gpu_name": "",
+  "torch_version": "2.15.0+cpu",
+  "cuda_version": "",
+  "hostname": "DESKTOP-UT6IR4H",
+  "machine": "AMD64",
+  "model_file": "C:\\Users\\user\\Jetson_Project\\Aminu\\pqfl-jetson\\results\\mnist-pc\\final_model.npz",
+  "model_sha256": "335ed9b12866a81b792c6b72fd6369a3af37592274d3eed94d511a75d68e918d",
+  "sample_indices": [
+    165,
+    409,
+    752,
+    1752,
+    2696,
+    3076,
+    5107,
+    6364,
+    8132,
+    8498
+  ],
+  "seed": 0,
+  "count": 10,
+  "sample_accuracy": 1.0,
+  "per_image_ms": {
+    "mean": 0.6651399999100249,
+    "median": 0.6693000013910932,
+    "min": 0.6123000021034386,
+    "max": 0.6917999999132007
+  },
+  "batch_of_samples_ms_median": 3.378999997948995,
+  "batch_size": 10,
+  "warmup_runs": 5,
+  "batch_repeats": 20,
+  "predictions": [
+    5,
+    1,
+    4,
+    5,
+    9,
+    4,
+    7,
+    7,
+    5,
+    2
+  ],
+  "time": "2026-12-09 01:55:44"
+}

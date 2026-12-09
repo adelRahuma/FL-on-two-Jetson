@@ -1,0 +1,3 @@
+ts,round,start_time,fit_duration_s,eval_duration_s,round_total_s,clients_ok,num_clients_ok,failures,aggregated,waited_for_clients_s,loss,accuracy
+1796845677.451215,1,2026-12-09 19:47:57,0.217,0.002,0.22,jetson-b(2000),1,0,True,31.803,0.009624,1.0
+1796845677.528468,2,2026-12-09 19:47:57,0.056,0.002,0.058,jetson-b(2000),1,0,True,0.0,0.005922,1.0
